@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth overflow-x-hidden">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+
+
+  <title>Stress-Free Dog & Cat Grooming in Flushing, NY | Magic Paws</title>
+
+  <meta name="description" content="Professional stress-free dog and cat grooming in Flushing, Queens NY. Personalized pet grooming focused on calm, loving care for anxious pets. Pick up & drop off available." />
+  <meta name="keywords" content="dog grooming Flushing NY, cat grooming Queens NY, pet grooming Queens, stress-free pet grooming, pet grooming near me" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://magicpawspetspa.com" />
+  <meta name="theme-color" content="#570F72" />
+  <link rel="icon" type="image/webp" href="assets/images/Logo_Magic_Paws_7.webp" />
+
+  <!--
+       OPEN GRAPH — og:image debe ser URL absoluta
+ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Magic Paws" />
+  <meta property="og:title" content="Magic Paws | Stress-Free Pet Grooming in Flushing, NY" />
+  <meta property="og:description" content="Professional dog and cat grooming focused on calm, loving, stress-free care for your pet in Flushing, Queens NY." />
+  <meta property="og:image" content="https://magicpawspetspa.com/images/og-image.webp" />
+  <meta property="og:url" content="https://magicpawspetspa.com" />
+  <meta property="og:locale" content="en_US" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Magic Paws | Stress-Free Pet Grooming in Flushing, NY" />
+  <meta name="twitter:description" content="Professional dog and cat grooming focused on calm, loving, stress-free care." />
+  <meta name="twitter:image" content="https://magicpawspetspa.com/images/og-image.webp" />
+
+  <!-- ═══════════════════════════════════════════
+       SCHEMA JSON-LD — LocalBusiness (AnimalCareService)
+       CORREGIDO: @type, @id, url, image, sameAs
+  ═══════════════════════════════════════════ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AnimalCareService",
+    "name": "Magic Paws Pet Grooming Spa",
+    "@id": "https://magicpawspetspa.com",
+    "url": "https://magicpawspetspa.com",
+    "image": "https://magicpawspetspa.com/images/logo.webp",
+    "description": "Stress-free professional dog and cat grooming in Flushing, Queens NY. Specializing in nervous and anxious pets.",
+    "telephone": "+13479356838",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14639 58th Rd",
+      "addressLocality": "Flushing",
+      "addressRegion": "NY",
+      "postalCode": "11355",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 40.7420,
+      "longitude": -73.8220
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "10:00",
+        "closes": "18:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:00",
+        "closes": "16:00"
+      }
+    ],
+    "sameAs": [
+      "https://www.instagram.com/magicpaws_petspa",
+      "https://www.tiktok.com/@magicpawspetspa"
+    ]
+  }
+  </script>
+
+  <!-- ═══════════════════════════════════════════
+       PRECONNECT — reduce latencia de fonts y CDNs
+  ═══════════════════════════════════════════ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+  <!-- AOS movido a jsdelivr (más fiable que unpkg) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            purple: {
+              light: '#8C00BE',
+              dark: '#570F72',
+              bg: '#F9F5FF',
+            },
+            accent: {
+              yellow: '#F3EA35',
+              cyan: '#009CC4',
+            }
+          },
+          fontFamily: {
+            sans: ['Montserrat', 'sans-serif'],
+            display: ['Nunito', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    .wave-bottom {
+      clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+    }
+    .swiper-pagination-bullet-active {
+      background-color: #F3EA35 !important;
+    }
+
+    /* Movido de inline a clase reutilizable */
+    .services-title {
+      text-shadow:
+        2px  2px 0px #570F72,
+       -2px -2px 0px #570F72,
+        2px -2px 0px #570F72,
+       -2px  2px 0px #570F72;
+    }
+
+    /* Focus visible accesible — reemplaza focus:outline-none */
+    .focus-ring:focus-visible {
+      outline: 3px solid #F3EA35;
+      outline-offset: 2px;
+      border-radius: 4px;
+    }
+
+
+    /* ══════════════════════════════════════════
+       BEFORE & AFTER GALLERY
+    ══════════════════════════════════════════ */
+    .ba-card {
+      border-radius: 2rem;
+      overflow: hidden;
+      box-shadow: 0 8px 30px rgba(87,15,114,.10);
+      transition: transform .35s ease, box-shadow .35s ease;
+      cursor: pointer;
+      background: #fff;
+      position: relative;
+    }
+    .ba-card:hover { transform: translateY(-8px); box-shadow: 0 20px 50px rgba(87,15,114,.18); }
+    .ba-images { position: relative; height: 300px; width: 100%; overflow: hidden; }
+    .ba-image  { position: absolute; inset: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; }
+    .ba-image img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .img-before { background: linear-gradient(145deg,#d7c5e0,#b89fc8); z-index: 1; }
+    .img-after  { background: linear-gradient(145deg,#8C00BE,#570F72); z-index: 2; clip-path: circle(0% at 50% 50%); transition: clip-path .75s cubic-bezier(.4,0,.2,1); }
+    .ba-card:hover .img-after, .ba-card.revealed .img-after { clip-path: circle(150% at 50% 50%); }
+    .ba-badge { position: absolute; bottom: 16px; padding: 6px 16px; border-radius: 999px; font-size: .75rem; font-weight: 800; letter-spacing: .8px; text-transform: uppercase; font-family: 'Nunito',sans-serif; box-shadow: 0 4px 12px rgba(0,0,0,.12); transition: opacity .4s ease, transform .4s ease; }
+    .badge-before { left: 16px; background: rgba(255,255,255,.92); color: #570F72; z-index: 1; }
+    .badge-after  { right: 16px; background: #F3EA35; color: #570F72; z-index: 3; opacity: 0; transform: translateX(12px); }
+    .ba-card:hover .badge-after, .ba-card.revealed .badge-after { opacity: 1; transform: translateX(0); }
+    .ba-placeholder { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; width:100%; height:100%; font-family:'Montserrat',sans-serif; font-weight:700; font-size:.85rem; letter-spacing:.05em; }
+    /* FAQ details/summary */
+    details > summary { list-style: none; }
+    details > summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+
+<!-- ═══════════════════════════════════════════
+     BODY
+═══════════════════════════════════════════ -->
+<body class="bg-purple-bg text-gray-800 antialiased overflow-x-hidden">
+
+  <!-- WhatsApp flotante -->
+  <a
+    href="https://wa.me/13479356838"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Contact Magic Paws on WhatsApp — +1 347-935-6838"
+    class="fixed bottom-6 right-6 z-[100] bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 hover:shadow-[#25D366]/50 transition-all duration-300 flex items-center justify-center"
+  >
+    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+    </svg>
+  </a>
+
+  <!-- ══════════════════ HEADER ══════════════════ -->
+  <header class="bg-white shadow-sm sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex justify-between items-center h-20">
+
+<div class="flex-shrink-0">
+  <a href="#" aria-label="Magic Paws — Go to homepage">
+    <img src="assets/images/Logo_Magic_Paws_2.webp" alt="Magic Paws Logo" class="h-12 w-auto object-contain">
+  </a>
+</div>
+
+        <!-- Nav desktop -->
+        <nav class="hidden md:flex space-x-8" aria-label="Primary navigation">
+          <a href="#about"    class="text-gray-600 hover:text-purple-light font-semibold transition focus-ring">About</a>
+          <a href="#services" class="text-gray-600 hover:text-purple-light font-semibold transition focus-ring">Services</a>
+          <a href="#why-us"   class="text-gray-600 hover:text-purple-light font-semibold transition focus-ring">Why Us</a>
+          <a href="#gallery"   class="text-gray-600 hover:text-purple-light font-semibold transition focus-ring">Gallery</a>
+          <a href="#faq"      class="text-gray-600 hover:text-purple-light font-semibold transition focus-ring">FAQ</a>
+          <a href="#contact"  class="text-gray-600 hover:text-purple-light font-semibold transition focus-ring">Contact</a>
+        </nav>
+
+        <!-- CTA desktop -->
+        <div class="hidden md:flex items-center gap-4">
+          <a
+            href="https://wa.me/13479356838"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="font-bold text-purple-dark flex items-center gap-2 bg-accent-yellow px-5 py-2 rounded-full hover:bg-yellow-400 transition shadow-sm focus-ring"
+          >
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+              <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+            </svg>
+            Book Now
+          </a>
+        </div>
+
+        <!-- Hamburguesa mobile — CORREGIDO: aria-label, aria-expanded, aria-controls, sin focus:outline-none -->
+        <div class="md:hidden flex items-center">
+          <button
+            id="mobileMenuBtn"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileMenu"
+            class="text-gray-600 hover:text-purple-dark focus-ring rounded-md p-1"
+          >
+            <svg id="iconOpen"   class="h-8 w-8"          fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            <svg id="iconClose"  class="h-8 w-8 hidden"   fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Menú mobile -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-t border-gray-100 absolute w-full shadow-lg" role="navigation" aria-label="Mobile navigation">
+      <div class="px-4 pt-2 pb-6 space-y-2">
+        <a href="#about"    class="block px-3 py-3 text-base font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-dark rounded-md focus-ring">About</a>
+        <a href="#services" class="block px-3 py-3 text-base font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-dark rounded-md focus-ring">Services</a>
+        <a href="#why-us"   class="block px-3 py-3 text-base font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-dark rounded-md focus-ring">Why Us</a>
+        <a href="#gallery"  class="block px-3 py-3 text-base font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-dark rounded-md focus-ring">Gallery</a>
+        <a href="#faq"      class="block px-3 py-3 text-base font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-dark rounded-md focus-ring">FAQ</a>
+        <a href="#contact"  class="block px-3 py-3 text-base font-semibold text-gray-700 hover:bg-purple-50 hover:text-purple-dark rounded-md focus-ring">Contact</a>
+        <a
+          href="https://wa.me/13479356838"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="block mt-4 text-center bg-accent-yellow text-purple-dark font-bold px-4 py-3 rounded-xl shadow-md focus-ring"
+        >
+          Book on WhatsApp
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══════════════════ MAIN ══════════════════ -->
+  <!-- CORREGIDO: envuelto en <main> para semántica y SEO -->
+  <main id="main-content">
+
+    <!-- ── HERO ── -->
+    <section aria-label="Magic Paws hero" class="relative bg-purple-dark text-white wave-bottom pb-16 h-[85vh] min-h-[600px] flex items-center">
+
+<div class="swiper heroSwiper absolute inset-0 w-full h-full z-0 opacity-30">
+  <div class="swiper-wrapper">
+    
+    <div class="swiper-slide">
+      <img src="assets/images/hero-11.webp" alt="Pet grooming service" class="w-full h-full object-cover">
+    </div>
+    
+    <div class="swiper-slide">
+      <img src="assets/images/hero-22.webp" alt="Stress-free pet spa" class="w-full h-full object-cover">
+    </div>
+
+        <div class="swiper-slide">
+      <img src="assets/images/hero-33.webp" alt="Stress-free pet spa" class="w-full h-full object-cover">
+    </div>
+
+  </div>
+  <div class="swiper-pagination"></div>
+</div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full text-center" data-aos="fade-up">
+        <div class="inline-flex items-center gap-2 bg-accent-cyan text-white text-xs sm:text-sm font-bold py-1.5 px-5 rounded-full uppercase tracking-widest mb-8 shadow-lg">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+          Pick Up & Drop Off Available
+        </div>
+
+        <h1 class="font-display text-5xl md:text-7xl font-black leading-tight mb-6 tracking-tight">
+          Professional & <br class="hidden md:block" />
+          <span class="text-accent-yellow">loving</span> grooming.
+        </h1>
+
+        <p class="text-lg md:text-2xl text-purple-100 font-medium max-w-2xl mx-auto mb-10 leading-relaxed">
+          A stress-free experience. We prioritize the well-being and tranquility of your dog or cat in Flushing, NY.
+        </p>
+
+        <a
+          href="https://wa.me/13479356838"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center gap-3 bg-accent-yellow text-purple-dark font-display font-black text-xl py-4 px-10 rounded-full hover:bg-yellow-400 hover:scale-105 transition-all shadow-xl focus-ring"
+        >
+          Book via WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- ── ABOUT ── -->
+  <section id="about" class="py-24 bg-white relative">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+
+<div class="relative" data-aos="fade-right">
+  <div class="aspect-[4/5] bg-purple-100 rounded-[3rem] border-4 border-dashed border-purple-300 z-10 relative overflow-hidden shadow-xl">
+    
+    <img src="assets/images/IMG_2614.webp" alt="Magic Paws pet grooming experience" class="w-full h-full object-cover">
+    
+  </div>
+  <div class="absolute -bottom-8 -right-8 w-40 h-40 bg-accent-yellow rounded-full -z-0" aria-hidden="true"></div>
+  <div class="absolute -top-6 -left-6 w-20 h-20 bg-accent-cyan rounded-full -z-0 opacity-50" aria-hidden="true"></div>
+</div>
+
+      <div data-aos="fade-left">
+        <div class="inline-block bg-purple-bg text-purple-dark font-bold px-4 py-1.5 rounded-full mb-4 text-sm">
+          About Us
+        </div>
+        
+        <h2 class="font-display text-4xl lg:text-5xl text-purple-dark font-black mb-6 leading-tight">
+          Meet <span class="text-purple-light">Magic Paws</span>
+        </h2>
+        
+        <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+          At Magic Paws, our philosophy is simple: your pet's emotional and physical health always comes before aesthetics. 
+        </p>
+        
+        <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+          We don't do competitive grooming. Instead, we create a calm, clean, and positive environment tailored to each pet's temperament. Even if your furry friend is nervous or has had bad experiences in the past, we take the time to ensure they feel safe and loved.
+        </p>
+
+        <a
+          href="https://wa.me/13479356838"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-purple-dark text-white px-8 py-4 rounded-full font-bold hover:bg-purple-light transition shadow-lg focus-ring inline-block"
+        >
+          Contact Us Now
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    <!-- ── SERVICES ── -->
+    <section id="services" class="py-24 bg-gray-50 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16" data-aos="fade-up">
+          <h2 class="font-display text-5xl text-accent-yellow font-black services-title">
+            Our Services
+          </h2>
+          <p class="mt-4 text-gray-600 text-lg font-medium">Tailored grooming packages for your furry friend's specific needs.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+          <!-- Special Package -->
+          <article data-aos="fade-up" data-aos-delay="100" class="rounded-[3.5rem] overflow-hidden shadow-xl flex flex-col transform hover:-translate-y-2 transition duration-300 border-4 border-white ring-4 ring-purple-100">
+            <div class="bg-purple-light text-white text-center py-8 px-4 font-display font-black text-3xl pb-14 relative">
+              Special Package
+              <div class="absolute -bottom-1 left-0 w-full overflow-hidden leading-none" aria-hidden="true">
+                <svg class="relative block w-full h-10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,111.45,190.13,97.62,236.4,86.91,281.3,71.24,321.39,56.44Z" class="fill-accent-yellow"></path></svg>
+              </div>
+            </div>
+            <div class="bg-accent-yellow px-8 pb-10 pt-2 flex-grow text-purple-dark flex flex-col justify-between">
+              <ul class="space-y-3 font-bold text-lg mb-8">
+                <li class="flex items-center gap-2"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Xs to Small</li>
+                <li class="flex items-center gap-2"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Medium to Large</li>
+                <li class="flex items-center gap-2"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Extra Large to 2XL</li>
+              </ul>
+              <div class="bg-purple-dark/5 rounded-2xl p-4">
+                <p class="text-sm font-semibold leading-relaxed"><span class="font-black">Includes:</span> Bath, blow dry, ear cleaning, nail trim, nail file, hair cut, teeth brush.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Bath -->
+          <article data-aos="fade-up" data-aos-delay="200" class="rounded-[3.5rem] overflow-hidden shadow-xl flex flex-col transform hover:-translate-y-2 transition duration-300 border-4 border-white ring-4 ring-purple-100">
+            <div class="bg-purple-light text-white text-center py-8 px-4 font-display font-black text-3xl pb-14 relative">
+              Bath
+              <div class="absolute -bottom-1 left-0 w-full overflow-hidden leading-none" aria-hidden="true">
+                <svg class="relative block w-full h-10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,111.45,190.13,97.62,236.4,86.91,281.3,71.24,321.39,56.44Z" class="fill-accent-yellow"></path></svg>
+              </div>
+            </div>
+            <div class="bg-accent-yellow px-8 pb-10 pt-2 flex-grow text-purple-dark flex flex-col justify-between">
+              <ul class="space-y-3 font-bold text-lg mb-8">
+                <li class="flex items-center gap-2"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Xs to Small</li>
+                <li class="flex items-center gap-2"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Medium to Large</li>
+                <li class="flex items-center gap-2"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z"/></svg> Extra Large to 2XL</li>
+              </ul>
+              <div class="bg-purple-dark/5 rounded-2xl p-4">
+                <p class="text-sm font-semibold leading-relaxed"><span class="font-black">Includes:</span> Shampoo, blow dry, ear cleaning, nail trim/file, eye cleaning, anal glands, teeth brushing.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tidy Up -->
+          <article data-aos="fade-up" data-aos-delay="300" class="rounded-[3.5rem] overflow-hidden shadow-xl flex flex-col transform hover:-translate-y-2 transition duration-300 border-4 border-white ring-4 ring-purple-100">
+            <div class="bg-purple-light text-white text-center py-8 px-4 font-display font-black text-3xl pb-14 relative">
+              Tidy Up
+              <div class="absolute -bottom-1 left-0 w-full overflow-hidden leading-none" aria-hidden="true">
+                <svg class="relative block w-full h-10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,111.45,190.13,97.62,236.4,86.91,281.3,71.24,321.39,56.44Z" class="fill-accent-yellow"></path></svg>
+              </div>
+            </div>
+            <div class="bg-accent-yellow px-8 pb-10 pt-6 flex-grow text-purple-dark flex items-center">
+              <ul class="space-y-4 font-bold text-xl w-full">
+                <li class="flex items-center gap-3 bg-purple-dark/5 p-3 rounded-2xl"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg> Face trim</li>
+                <li class="flex items-center gap-3 bg-purple-dark/5 p-3 rounded-2xl"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg> Eyes trim</li>
+                <li class="flex items-center gap-3 bg-purple-dark/5 p-3 rounded-2xl"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg> Sanitary trim</li>
+                <li class="flex items-center gap-3 bg-purple-dark/5 p-3 rounded-2xl"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg> Coat trim</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Add Ons -->
+          <article data-aos="fade-up" data-aos-delay="100" class="rounded-[3.5rem] overflow-hidden shadow-xl flex flex-col transform hover:-translate-y-2 transition duration-300 border-4 border-white ring-4 ring-purple-100">
+            <div class="bg-purple-light text-white text-center py-8 px-4 font-display font-black text-3xl pb-14 relative">
+              Add Ons
+              <div class="absolute -bottom-1 left-0 w-full overflow-hidden leading-none" aria-hidden="true">
+                <svg class="relative block w-full h-10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,111.45,190.13,97.62,236.4,86.91,281.3,71.24,321.39,56.44Z" class="fill-accent-yellow"></path></svg>
+              </div>
+            </div>
+            <div class="bg-accent-yellow px-8 pb-10 pt-6 flex-grow text-purple-dark">
+              <ul class="grid grid-cols-2 gap-4 font-bold text-sm">
+                <li class="bg-purple-dark/5 p-3 rounded-xl text-center">Nail trim</li>
+                <li class="bg-purple-dark/5 p-3 rounded-xl text-center">Ear cleaning</li>
+                <li class="bg-purple-dark/5 p-3 rounded-xl text-center">Eye clean</li>
+                <li class="bg-purple-dark/5 p-3 rounded-xl text-center">Teeth brushing</li>
+                <li class="bg-purple-dark/5 p-3 rounded-xl text-center">Anal glands</li>
+                <li class="bg-purple-dark/5 p-3 rounded-xl text-center">Pad & paw treatment</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Color Service -->
+          <article data-aos="fade-up" data-aos-delay="200" class="rounded-[3.5rem] overflow-hidden shadow-xl flex flex-col transform hover:-translate-y-2 transition duration-300 border-4 border-white ring-4 ring-purple-100">
+            <div class="bg-purple-light text-white text-center py-8 px-4 font-display font-black text-3xl pb-14 relative">
+              Color Service
+              <div class="absolute -bottom-1 left-0 w-full overflow-hidden leading-none" aria-hidden="true">
+                <svg class="relative block w-full h-10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,111.45,190.13,97.62,236.4,86.91,281.3,71.24,321.39,56.44Z" class="fill-accent-yellow"></path></svg>
+              </div>
+            </div>
+            <div class="bg-accent-yellow px-8 pb-10 pt-6 flex-grow text-purple-dark">
+              <ul class="space-y-3 font-bold text-lg">
+                <li class="flex items-center gap-2 border-b border-purple-dark/10 pb-2"><svg class="w-5 h-5 text-purple-light" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.4h7.6l-6 4.6 2.3 7.4-6.3-4.8-6.3 4.8 2.3-7.4-6-4.6h7.6z"/></svg> Ears</li>
+                <li class="flex items-center gap-2 border-b border-purple-dark/10 pb-2"><svg class="w-5 h-5 text-purple-light" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.4h7.6l-6 4.6 2.3 7.4-6.3-4.8-6.3 4.8 2.3-7.4-6-4.6h7.6z"/></svg> Tail</li>
+                <li class="flex items-center gap-2 border-b border-purple-dark/10 pb-2"><svg class="w-5 h-5 text-purple-light" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.4h7.6l-6 4.6 2.3 7.4-6.3-4.8-6.3 4.8 2.3-7.4-6-4.6h7.6z"/></svg> Paws</li>
+                <li class="flex items-center gap-2 border-b border-purple-dark/10 pb-2"><svg class="w-5 h-5 text-purple-light" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.4h7.6l-6 4.6 2.3 7.4-6.3-4.8-6.3 4.8 2.3-7.4-6-4.6h7.6z"/></svg> Head</li>
+                <li class="flex items-center gap-2"><svg class="w-5 h-5 text-purple-light" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.4 7.4h7.6l-6 4.6 2.3 7.4-6.3-4.8-6.3 4.8 2.3-7.4-6-4.6h7.6z"/></svg> Full body</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Extra Services -->
+          <article data-aos="fade-up" data-aos-delay="300" class="rounded-[3.5rem] overflow-hidden shadow-xl flex flex-col transform hover:-translate-y-2 transition duration-300 border-4 border-white ring-4 ring-purple-100">
+            <div class="bg-purple-light text-white text-center py-8 px-4 font-display font-black text-3xl pb-14 relative">
+              Extra Services
+              <div class="absolute -bottom-1 left-0 w-full overflow-hidden leading-none" aria-hidden="true">
+                <svg class="relative block w-full h-10" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,111.45,190.13,97.62,236.4,86.91,281.3,71.24,321.39,56.44Z" class="fill-accent-yellow"></path></svg>
+              </div>
+            </div>
+            <div class="bg-accent-yellow px-6 pb-10 pt-4 flex-grow text-purple-dark">
+              <div class="bg-white/40 p-4 rounded-2xl mb-4 text-center">
+                <p class="font-black text-[15px] mb-1 flex items-center justify-center gap-2">
+                  <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20h20v2H2v-2zm2-2l2.5-9 3.5 3 2-7 2 7 3.5-3L20 18H4z"/></svg>
+                  Super Spoiled Package
+                </p>
+                <p class="text-xs font-semibold text-purple-dark/80 leading-snug">Relaxing bath with blueberry facial, hydrating shampoo and paw hydrating treatment.</p>
+              </div>
+              <ul class="grid grid-cols-2 gap-2 font-bold text-xs text-center">
+                <li class="bg-purple-dark/5 p-2 rounded-lg">Flea bath</li>
+                <li class="bg-purple-dark/5 p-2 rounded-lg">De-shedding</li>
+                <li class="bg-purple-dark/5 p-2 rounded-lg">Sensitive skin</li>
+                <li class="bg-purple-dark/5 p-2 rounded-lg">Knots removal</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── WHY US ── -->
+    <section id="why-us" class="py-24 bg-purple-bg relative overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+
+          <div data-aos="fade-right">
+            <div class="inline-block bg-white text-purple-dark font-bold px-4 py-1.5 rounded-full mb-4 text-sm shadow-sm border border-purple-100">
+              Our Difference
+            </div>
+            <h2 class="font-display text-4xl lg:text-5xl text-purple-dark font-black mb-6 leading-tight">
+              Why choose <span class="text-purple-light">Magic Paws</span>?
+            </h2>
+            <p class="text-gray-600 text-lg mb-10 leading-relaxed">
+              Because your pet deserves patience, not a rush. We provide a premium grooming experience focused on safety and emotional comfort.
+            </p>
+
+            <div class="space-y-8">
+              <div class="flex items-start gap-5">
+                <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <svg class="w-8 h-8 text-purple-light" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-xl text-purple-dark mb-2">100% Stress-Free</h3>
+                  <p class="text-gray-600 leading-relaxed">No rushed cuts. We take 2–3 hours per pet, working at their pace to ensure they feel safe and comfortable the entire time.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-5">
+                <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <svg class="w-8 h-8 text-purple-light" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 11c0 3.517-1.009 6.799-2.753 9.571m-3.44-2.04l.054-.09A13.916 13.916 0 008 11a4 4 0 118 0c0 1.017-.07 2.019-.203 3m-2.118 6.844A21.88 21.88 0 0015.171 17m3.839 1.132c.645-2.266.99-4.659.99-7.132A8 8 0 008 4.07M3 15.364c.64-1.319 1-2.8 1-4.364 0-1.457.39-2.823 1.07-4"></path></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-xl text-purple-dark mb-2">One-on-One Care</h3>
+                  <p class="text-gray-600 leading-relaxed">We work without owners present to avoid overstimulation, allowing your pet to build trust directly with our groomer.</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-5">
+                <div class="w-14 h-14 bg-purple-100 rounded-2xl flex items-center justify-center flex-shrink-0 shadow-sm">
+                  <svg class="w-8 h-8 text-purple-light" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-xl text-purple-dark mb-2">Cat Experts</h3>
+                  <p class="text-gray-600 leading-relaxed">We love felines! We have the specialized patience and techniques required to groom nervous cats safely and effectively.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+<div class="relative" data-aos="fade-left">
+  <div class="aspect-square md:aspect-[4/5] bg-white rounded-[3rem] border-4 border-dashed border-purple-200 z-10 relative overflow-hidden shadow-xl">
+    
+    <img src="assets/images/IMG_3397.webp" alt="A happy and relaxed pet at Magic Paws" class="w-full h-full object-cover">
+    
+  </div>
+  <div class="absolute -bottom-8 -left-8 w-32 h-32 bg-accent-cyan rounded-full -z-0 opacity-20" aria-hidden="true"></div>
+  <div class="absolute -top-8 -right-8 w-24 h-24 bg-accent-yellow rounded-full -z-0" aria-hidden="true"></div>
+</div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ── BEFORE & AFTER GALLERY ── -->
+    <section id="gallery" class="py-24 bg-gray-50 relative overflow-hidden">
+
+      <!-- Decoración de fondo -->
+      <div class="absolute top-0 right-0 w-72 h-72 bg-purple-light/5 rounded-full -translate-y-1/2 translate-x-1/2 pointer-events-none" aria-hidden="true"></div>
+      <div class="absolute bottom-0 left-0 w-48 h-48 bg-accent-cyan/5 rounded-full translate-y-1/2 -translate-x-1/2 pointer-events-none" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Encabezado -->
+        <div class="text-center mb-14" data-aos="fade-up">
+          <div class="inline-flex items-center gap-2 bg-purple-bg text-purple-dark font-bold px-4 py-1.5 rounded-full mb-4 text-sm">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+            Real Transformations
+          </div>
+          <h2 class="font-display text-4xl lg:text-5xl text-purple-dark font-black">Before &amp; After Gallery</h2>
+          <p class="mt-4 text-gray-500 text-lg">
+            Hover — or tap on mobile — to reveal the transformation
+          </p>
+        </div>
+
+        <!-- Grid de cards -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+         <!-- Card 1 - Max -->
+          <article class="ba-card" data-aos="fade-up" data-aos-delay="100" aria-label="Before and after grooming: Max - Maltipoo">
+            <div class="ba-images">
+              <!-- BEFORE -->
+              <div class="ba-image img-before">
+                <!-- AQUÍ PONES LA FOTO "ANTES" -->
+                <img src="assets/images/before-1.webp" alt="Max antes del grooming" loading="lazy">
+                
+                <!-- Borramos el div "ba-placeholder" que estaba aquí -->
+                <div class="ba-badge badge-before">Before</div>
+              </div>
+              <!-- AFTER -->
+              <div class="ba-image img-after">
+                <!-- AQUÍ PONES LA FOTO "DESPUÉS" -->
+                <img src="assets/images/after-1.webp" alt="Max después del grooming" loading="lazy">
+                
+                <!-- Borramos el div "ba-placeholder" que estaba aquí -->
+                <div class="ba-badge badge-after">After</div>
+              </div>
+            </div>
+            <div class="p-5 text-center bg-white">
+              <p class="font-display font-black text-purple-dark text-lg">Max</p>
+              <p class="text-gray-500 text-sm font-semibold">Maltipoo</p>
+              <p class="text-gray-400 text-xs mt-1">Hover to reveal</p>
+            </div>
+          </article>
+
+          <!-- Card 2 - Luna -->
+          <article class="ba-card" data-aos="fade-up" data-aos-delay="200" aria-label="Before and after grooming: Luna - Pomeranian">
+            <div class="ba-images">
+              <div class="ba-image img-before">
+                <!-- AQUÍ PONES LA FOTO "ANTES" -->
+                <img src="assets/images/before-2.webp" alt="Luna antes del grooming" loading="lazy">
+                
+                <!-- Borramos el placeholder -->
+                <div class="ba-badge badge-before">Before</div>
+              </div>
+              <div class="ba-image img-after">
+                <!-- AQUÍ PONES LA FOTO "DESPUÉS" -->
+                <img src="assets/images/after-2.webp" alt="Luna después del grooming" loading="lazy">
+                
+                <!-- Borramos el placeholder -->
+                <div class="ba-badge badge-after">After</div>
+              </div>
+            </div>
+            <div class="p-5 text-center bg-white">
+              <p class="font-display font-black text-purple-dark text-lg">Luna</p>
+              <p class="text-gray-500 text-sm font-semibold">Pomeranian</p>
+              <p class="text-gray-400 text-xs mt-1">Hover to reveal</p>
+            </div>
+          </article>
+
+          <!-- Card 3 - Coco -->
+          <article class="ba-card" data-aos="fade-up" data-aos-delay="300" aria-label="Before and after grooming: Coco - Schnauzer">
+            <div class="ba-images">
+              <div class="ba-image img-before">
+                <!-- AQUÍ PONES LA FOTO "ANTES" -->
+                <img src="assets/images/before-3.webp" alt="Coco antes del grooming" loading="lazy">
+                
+                <!-- Borramos el placeholder -->
+                <div class="ba-badge badge-before">Before</div>
+              </div>
+              <div class="ba-image img-after">
+                <!-- AQUÍ PONES LA FOTO "DESPUÉS" -->
+                <img src="assets/images/after-3.webp" alt="Coco después del grooming" loading="lazy">
+                
+                <!-- Borramos el placeholder -->
+                <div class="ba-badge badge-after">After ✨</div>
+              </div>
+            </div>
+            <div class="p-5 text-center bg-white">
+              <p class="font-display font-black text-purple-dark text-lg">Coco</p>
+              <p class="text-gray-500 text-sm font-semibold">Schnauzer</p>
+              <p class="text-gray-400 text-xs mt-1">Hover to reveal</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- CTA debajo de la galería -->
+        <div class="mt-14 text-center" data-aos="fade-up">
+          <p class="text-gray-500 font-semibold mb-4">Want your pet to look this good?</p>
+          <a
+            href="https://wa.me/13479356838"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center gap-3 bg-accent-yellow text-purple-dark font-display font-black text-lg py-4 px-10 rounded-full hover:bg-yellow-400 hover:scale-105 transition-all shadow-xl focus-ring"
+          >
+            Book your appointment
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ── FAQ ── -->
+    <section id="faq" class="py-24 bg-white">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-14" data-aos="fade-up">
+          <div class="inline-block bg-purple-bg text-purple-dark font-bold px-4 py-1.5 rounded-full mb-4 text-sm">
+            Got Questions?
+          </div>
+          <h2 class="font-display text-4xl lg:text-5xl text-purple-dark font-black">Frequently Asked Questions</h2>
+          <p class="mt-4 text-gray-600 text-lg">Everything you need to know about our stress-free approach.</p>
+        </div>
+
+        <div class="space-y-4" data-aos="fade-up" data-aos-delay="100">
+
+          <details class="group bg-gray-50 rounded-2xl border border-gray-100 p-6 shadow-sm">
+            <summary class="flex justify-between items-center font-bold cursor-pointer text-lg text-gray-800 list-none">
+              How long does the grooming session take?
+              <span class="transition-transform duration-300 group-open:rotate-180 text-accent-cyan flex-shrink-0 ml-4" aria-hidden="true">
+                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p class="text-gray-600 mt-4 leading-relaxed">
+              The duration depends on the size, coat type, and temperament of your pet. Generally, full grooming takes between 2 to 3 hours. We do not rush — we take our time to ensure your pet is calm and stress-free throughout the entire session.
+            </p>
+          </details>
+
+          <details class="group bg-gray-50 rounded-2xl border border-gray-100 p-6 shadow-sm">
+            <summary class="flex justify-between items-center font-bold cursor-pointer text-lg text-gray-800 list-none">
+              Do you groom cats? Why is it slightly more expensive?
+              <span class="transition-transform duration-300 group-open:rotate-180 text-accent-cyan flex-shrink-0 ml-4" aria-hidden="true">
+                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p class="text-gray-600 mt-4 leading-relaxed">
+              Yes, we groom cats! Felines require special handling because they can get stressed more easily and move a lot. It requires specialized techniques and extreme patience to ensure a safe, stress-free experience, which reflects in the pricing.
+            </p>
+          </details>
+
+          <details class="group bg-gray-50 rounded-2xl border border-gray-100 p-6 shadow-sm">
+            <summary class="flex justify-between items-center font-bold cursor-pointer text-lg text-gray-800 list-none">
+              My dog gets stressed easily. How do you handle it?
+              <span class="transition-transform duration-300 group-open:rotate-180 text-accent-cyan flex-shrink-0 ml-4" aria-hidden="true">
+                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p class="text-gray-600 mt-4 leading-relaxed">
+              That's exactly our specialty! We adapt to your dog's temperament. We stop and take breaks if necessary so they feel safe. We also work without owners present, as pets generally behave much better and calmer without the overstimulation of their owners nearby.
+            </p>
+          </details>
+
+          <details class="group bg-gray-50 rounded-2xl border border-gray-100 p-6 shadow-sm">
+            <summary class="flex justify-between items-center font-bold cursor-pointer text-lg text-gray-800 list-none">
+              I don't have time or transportation. What can I do?
+              <span class="transition-transform duration-300 group-open:rotate-180 text-accent-cyan flex-shrink-0 ml-4" aria-hidden="true">
+                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p class="text-gray-600 mt-4 leading-relaxed">
+              Don't worry! We offer a convenient Pick Up and Drop Off service (subject to availability) designed exactly for clients with busy schedules or no transportation. Let us know when you book your appointment!
+            </p>
+          </details>
+
+          <details class="group bg-gray-50 rounded-2xl border border-gray-100 p-6 shadow-sm">
+            <summary class="flex justify-between items-center font-bold cursor-pointer text-lg text-gray-800 list-none">
+              How do I book an appointment?
+              <span class="transition-transform duration-300 group-open:rotate-180 text-accent-cyan flex-shrink-0 ml-4" aria-hidden="true">
+                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p class="text-gray-600 mt-4 leading-relaxed">
+              It's easy! Just send us a message on WhatsApp at <a href="https://wa.me/13479356838" class="text-purple-light font-bold hover:underline" target="_blank" rel="noopener noreferrer">+1 347-935-6838</a>. We'll confirm your appointment, discuss your pet's needs, and make sure everything is ready for their spa day.
+            </p>
+          </details>
+
+          <details class="group bg-gray-50 rounded-2xl border border-gray-100 p-6 shadow-sm">
+            <summary class="flex justify-between items-center font-bold cursor-pointer text-lg text-gray-800 list-none">
+              Do you serve areas outside of Flushing, NY?
+              <span class="transition-transform duration-300 group-open:rotate-180 text-accent-cyan flex-shrink-0 ml-4" aria-hidden="true">
+                <svg fill="none" height="24" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24" width="24"><path d="M6 9l6 6 6-6"></path></svg>
+              </span>
+            </summary>
+            <p class="text-gray-600 mt-4 leading-relaxed">
+              Our salon is located in Flushing, Queens, NY — conveniently accessible from many nearby neighborhoods. Our Pick Up & Drop Off service (subject to availability) may also cover surrounding areas. Contact us on WhatsApp to check availability for your location!
+            </p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact" class="bg-purple-dark text-white pt-24 pb-12 rounded-t-[4rem] relative mt-10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-16 mb-16">
+          <div data-aos="fade-right">
+            <h2 class="font-display text-4xl text-accent-yellow font-black mb-4">Let's book your appointment!</h2>
+            <p class="text-purple-100 text-lg mb-10">Reach out to us to schedule your pet's next spa day.</p>
+
+            <address class="not-italic space-y-8">
+              <div class="flex items-start gap-5">
+                <div class="w-14 h-14 bg-purple-700/50 rounded-2xl flex items-center justify-center flex-shrink-0 text-accent-cyan">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-xl mb-1">Location</h3>
+                  <p class="text-purple-200">14639 58th Rd<br>Flushing, NY 11355</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-5">
+                <div class="w-14 h-14 bg-purple-700/50 rounded-2xl flex items-center justify-center flex-shrink-0 text-accent-cyan">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-xl mb-1">Business Hours</h3>
+                  <p class="text-purple-200">Mon – Fri: 10:00 AM – 6:00 PM<br>Sat: 8:00 AM – 4:00 PM</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-5">
+                <div class="w-14 h-14 bg-accent-yellow rounded-2xl flex items-center justify-center flex-shrink-0 text-purple-dark">
+                  <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-xl mb-1">WhatsApp</h3>
+                  <a href="https://wa.me/13479356838" target="_blank" rel="noopener noreferrer" class="text-accent-yellow font-black text-2xl hover:underline focus-ring">+1 347-935-6838</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-5">
+                <div class="w-14 h-14 bg-purple-700/50 rounded-2xl flex items-center justify-center flex-shrink-0 text-accent-cyan">
+                  <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </div>
+                <div>
+                  <h3 class="font-bold text-xl mb-1">Follow Us</h3>
+                  <div class="flex items-center gap-3 mt-1">
+                    <a href="https://www.instagram.com/magicpaws_petspa?igsh=dDNtanF1eDZxZW96" target="_blank" rel="noopener noreferrer" aria-label="Magic Paws on Instagram" class="text-purple-200 hover:text-accent-yellow font-bold transition focus-ring">Instagram</a>
+                    <span class="text-purple-400" aria-hidden="true">•</span>
+                    <a href="https://www.tiktok.com/@magicpawspetspa?_r=1&_t=ZS-97HKjyGtqwk" target="_blank" rel="noopener noreferrer" aria-label="Magic Paws on TikTok" class="text-purple-200 hover:text-accent-yellow font-bold transition focus-ring">TikTok</a>
+                  </div>
+                </div>
+              </div>
+            </address>
+          </div>
+
+          <!-- Google Maps — CORREGIDO: title en iframe para accesibilidad -->
+          <div data-aos="fade-left" class="bg-purple-800 rounded-3xl overflow-hidden shadow-2xl min-h-[350px] relative">
+            <iframe
+              title="Magic Paws Pet Grooming location on Google Maps"
+              src="https://maps.google.com/maps?q=14639+58th+Rd,+Flushing,+NY+11355&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style="border:0; position:absolute; top:0; left:0;"
+              allowfullscreen
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+  <!-- fin <main> -->
+
+  <!-- ══════════════════ FOOTER ══════════════════ -->
+  <!-- CORREGIDO: ahora usa <footer> en lugar de div dentro de section -->
+  <footer class="bg-purple-dark text-white" aria-label="Site footer">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-10">
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-12 pb-12">
+
+        <!-- Logo + descripción + redes -->
+        <div class="md:col-span-2">
+          <a href="#" aria-label="Magic Paws — Go to homepage" class="inline-block mb-6">
+            <img src="assets/images/Logo_Magic_Paws_2.webp" alt="Magic Paws Logo" class="h-24 w-auto object-contain">
+          </a>
+          <p class="text-purple-200 leading-relaxed max-w-sm mb-6">
+            Stress-free, personalized dog and cat grooming in Flushing, Queens NY — where your pet's comfort always comes first.
+          </p>
+          <div class="flex items-center gap-4">
+            <a
+              href="https://www.instagram.com/magicpaws_petspa?igsh=dDNtanF1eDZxZW96"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Magic Paws on Instagram"
+              class="w-11 h-11 bg-purple-700/50 rounded-full flex items-center justify-center text-purple-100 hover:bg-accent-yellow hover:text-purple-dark transition focus-ring"
+            >
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </a>
+            <a
+              href="https://www.tiktok.com/@magicpawspetspa?_r=1&_t=ZS-97HKjyGtqwk"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Magic Paws on TikTok"
+              class="w-11 h-11 bg-purple-700/50 rounded-full flex items-center justify-center text-purple-100 hover:bg-accent-yellow hover:text-purple-dark transition focus-ring"
+            >
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82s.51.5 0 0A4.278 4.278 0 0115.54 3h-3.09v12.4a2.592 2.592 0 01-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 004.31 1.38V7.3s-1.88.09-3.25-1.48z"/></svg>
+            </a>
+            <a
+              href="https://wa.me/13479356838"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Magic Paws on WhatsApp"
+              class="w-11 h-11 bg-purple-700/50 rounded-full flex items-center justify-center text-purple-100 hover:bg-accent-yellow hover:text-purple-dark transition focus-ring"
+            >
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div>
+          <h3 class="font-display font-black text-lg text-accent-yellow mb-5">Quick Links</h3>
+          <nav class="flex flex-col gap-3 text-purple-300 font-semibold" aria-label="Footer navigation">
+            <a href="#about"    class="hover:text-accent-yellow transition focus-ring w-fit">About</a>
+            <a href="#services" class="hover:text-accent-yellow transition focus-ring w-fit">Services</a>
+            <a href="#why-us"   class="hover:text-accent-yellow transition focus-ring w-fit">Why Us</a>
+            <a href="#gallery"  class="hover:text-accent-yellow transition focus-ring w-fit">Gallery</a>
+            <a href="#faq"      class="hover:text-accent-yellow transition focus-ring w-fit">FAQ</a>
+            <a href="#contact"  class="hover:text-accent-yellow transition focus-ring w-fit">Contact</a>
+          </nav>
+        </div>
+
+        <!-- Contacto -->
+        <div>
+          <h3 class="font-display font-black text-lg text-accent-yellow mb-5">Contact</h3>
+          <ul class="flex flex-col gap-4 text-purple-300 font-medium">
+            <li class="flex items-start gap-3">
+              <span class="w-9 h-9 bg-purple-700/50 rounded-lg flex items-center justify-center flex-shrink-0 text-accent-cyan" aria-hidden="true">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+              </span>
+              <span class="mt-1.5">14639 58th Rd<br>Flushing, NY 11355</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-9 h-9 bg-purple-700/50 rounded-lg flex items-center justify-center flex-shrink-0 text-accent-cyan" aria-hidden="true">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+              </span>
+              <a href="tel:+13479356838" class="mt-1.5 hover:text-accent-yellow transition focus-ring">+1 347-935-6838</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-9 h-9 bg-purple-700/50 rounded-lg flex items-center justify-center flex-shrink-0 text-accent-cyan" aria-hidden="true">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+              </span>
+              <a href="mailto:info@magicpawspetspa.com" class="mt-1.5 hover:text-accent-yellow transition focus-ring">info@magicpawspetspa.com</a>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-9 h-9 bg-purple-700/50 rounded-lg flex items-center justify-center flex-shrink-0 text-accent-cyan" aria-hidden="true">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              </span>
+              <span class="mt-1.5">Mon – Fri: 10AM – 6PM<br>Sat: 8AM – 4PM</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="border-t border-purple-800 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+        <p class="font-black text-lg">Magic Paws Pet Grooming Spa</p>
+        <p class="text-purple-400 text-sm text-center md:text-right">
+          © <span id="year"></span> Magic Paws Pet Grooming Spa Corp. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════ SCRIPTS ══════════════════ -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+  <!-- AOS desde jsdelivr (más fiable) -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+  <script>
+
+    // Before & After — tap to reveal on mobile/touch devices
+    document.querySelectorAll('.ba-card').forEach(card => {
+      card.addEventListener('click', () => {
+        card.classList.toggle('revealed');
+      });
+    });
+
+    // Año dinámico en el footer
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // AOS
+    AOS.init({ duration: 900, once: true, offset: 50 });
+
+    // Swiper
+    const swiper = new Swiper('.heroSwiper', {
+      loop: true,
+      effect: 'fade',
+      autoplay: { delay: 4500, disableOnInteraction: false },
+      pagination: { el: '.swiper-pagination', clickable: true },
+    });
+
+    // Menú mobile — CORREGIDO: aria-expanded + icono toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu    = document.getElementById('mobileMenu');
+    const iconOpen      = document.getElementById('iconOpen');
+    const iconClose     = document.getElementById('iconClose');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      mobileMenuBtn.setAttribute('aria-expanded', String(!isOpen));
+      mobileMenuBtn.setAttribute('aria-label', isOpen ? 'Open navigation menu' : 'Close navigation menu');
+      iconOpen.classList.toggle('hidden');
+      iconClose.classList.toggle('hidden');
+    });
+
+    // Cerrar menú al hacer clic en cualquier link del menú mobile
+    document.querySelectorAll('#mobileMenu a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        mobileMenuBtn.setAttribute('aria-label', 'Open navigation menu');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+  </script>
+
+</body>
+</html>
